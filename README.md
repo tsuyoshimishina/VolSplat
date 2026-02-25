@@ -55,6 +55,23 @@ Pixel-aligned feed-forward 3DGS methods suffer from two primary limitations: 1) 
 
 Our code is developed and tested with **PyTorch 2.4.0**, **CUDA 12.1**, and **Python 3.10**.
 
+### Quick Setup (Recommended)
+
+Run the setup script to automatically create the conda environment, install all dependencies,
+build native CUDA extensions, and download the model checkpoint:
+
+```bash
+./setup.sh
+```
+
+After setup, verify the installation:
+
+```bash
+./setup.sh --check
+```
+
+### Manual Setup
+
 ```bash
 conda create -n volsplat python=3.10
 conda activate volsplat
